@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-gray-100">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivalik Bhagrathi Public School</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="favicon.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body class="h-full">
+  <!-- Navbar Starts -->
+  <nav class="bg-slate-300 shadow-lg h-[100px] fixed top-0 left-0 right-0 z-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-24 justify-between items-center">
+
+        <!-- Logo -->
+        <div class="flex-shrink-0 flex items-center">
+          <img src="assests/bhagirathilogo.png" alt="Company Logo" class="h-20 w-auto rounded" />
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden sm:flex sm:space-x-6">
+          <a href="index.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Home</a>
+          <a href="about.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">About</a>
+          <a href="admission.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Admission</a>
+          <a href="faculty.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Faculty</a>
+          <a href="contact.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Contact Us</a>
+        </div>
+
+        <!-- Right Side Icons + Mobile Menu Button -->
+        <div class="flex items-center space-x-4">
+          <!-- Notification -->
+          <button class="text-gray-800 hover:text-blue-600 p-1 rounded-full" aria-label="View notifications">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+            </svg>
+          </button>
+
+          <!-- Profile -->
+          <img class="h-8 w-8 rounded-full border-2 border-white"
+            src="https://images.pexels.com/photos/5011647/pexels-photo-5011647.jpeg" alt="User Profile" />
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-button"
+            class="sm:hidden text-gray-800 hover:text-blue-600 focus:outline-none p-2 rounded-md cursor-pointer"
+            aria-label="Toggle menu">
+            <svg id="menu-icon" class="h-6 w-6 block" fill="none" stroke="currentColor" stroke-width="1.5"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="close-icon" class="h-6 w-6 hidden" fill="none" stroke="currentColor" stroke-width="1.5"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="sm:hidden hidden bg-slate-300 px-2 pt-2 pb-3 space-y-1">
+      <a href="index.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Home</a>
+      <a href="about.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">About</a>
+      <a href="admission.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Admission</a>
+      <a href="faculty.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Faculty</a>
+      <a href="contact.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Navbar Ends -->
+
+
+
+  <!-- slider  -->
+  <div class="w-screen h-screen overflow-hidden relative slider">
+    <div id="slider" class="flex transition-transform duration-700 ease-in-out h-full">
+      <img src="assests/building1.jpg" class="w-screen h-full object-cover flex-shrink-0" />
+      <img src="assests/chemistryLab3.jpg" class="w-screen h-full object-cover flex-shrink-0" />
+      <img src="assests/dance.jpg" class="w-screen h-full object-cover flex-shrink-0" />
+      <img src="assests/classroom1.jpg" class="w-screen h-full object-cover flex-shrink-0" />
+    </div>
+  </div>
+
+  <!-- slider ends -->
+
+
+  <!-- <section class=" lg:flex about-section bg-[#68452E] py-2 w-full lg:gap-x-5 space-y-20">
+
+    <div class="text-center text-4xl bg-[#E31414] w-[80%]">
+      <h2>About Us</h2>
+      <p>Some info here...</p>
+    </div>
+    <div class=" w-[90%] "><img src="assests/building1.jpg" alt="" class="items-center"></div>
+  </section> -->
+  <section class="px-4 sm:px-6 lg:px-8 bg-[#E31414] w-full py-10">
+    <div class="flex flex-col lg:flex-row items-center lg:items-start gap-10 max-w-screen-xl mx-auto">
+
+      <!-- Text Content -->
+      <div class="w-full lg:w-1/2 mt-10 lg:mt-10">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl text-white mb-6 text-center lg:text-left lg:ml-0">
+          Shivalik Bhagirathi Public Senior Secondary School
+        </h1>
+        <p class="text-white text-base sm:text-lg lg:text-xl mb-6 text-justify lg:ml-0 px-2 sm:px-0">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum, numquam iusto, commodi odit doloremque
+          dignissimos aut vitae mollitia deleniti dicta minus laborum facilis a perspiciatis nemo illo quaerat corporis
+          cum.
+        </p>
+        <div class="text-center lg:text-left lg:ml-0">
+          <button
+            class="px-6 py-2 bg-blue-600 hover:bg-red-600 transition-all rounded-xl text-white border border-white">
+            Read More
+          </button>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="w-full lg:w-1/2 flex justify-center">
+        <img src="assests/building1.jpg" alt="School Building"
+          class="w-full max-w-[600px] sm:max-w-[700px] lg:max-w-[800px] h-auto opacity-80 rounded-lg" />
+      </div>
+    </div>
+
+    <!-- Full width background wrapper -->
+    <div class="bg-[#064289] w-[100%] py-5 mt-5">
+      <!-- Centered content container -->
+      <div
+        class="text-white px-6 flex flex-col lg:flex-row items-center justify-between rounded-md max-w-screen-xl mx-auto">
+        <div class="text-center lg:text-left mb-4 lg:mb-0">
+          <h2 class="text-lg lg:text-xl font-medium">ADMISSIONS ENQUIRY</h2>
+          <h1 class="text-xl lg:text-2xl font-semibold">ADMISSIONS OPEN 2024-25</h1>
+        </div>
+
+        <div class="mt-4 lg:mt-0">
+          <button class="bg-[#E31414] hover:bg-[#c01010] transition-all rounded-xl text-white px-6 py-3">
+            Enroll Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Place to know -->
+  <section class="px-4 sm:px-6 lg:px-28 mt-8">
+
+    <h2 class="text-3xl font-bold mb-10 text-center text-[#FF7010]">
+      A place to get knowledge and Shapes Your Dreams
+    </h2>
+
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- Text Content -->
+      <div>
+        <h5 class="text-2xl mb-5 font-medium text-gray-600">
+          Shivalik Bhagirathi Public Senior Secondary School: ensure excellence in all the fields
+        </h5>
+        <p class="text-base font-medium text-justify">
+          Shivalik Bhagirathi Public Senior Secondary school is a Co-educational school affiliated to
+          Uttarakhand Board of Secondary Education, Ramnagar, Nainital. The school is situated in Tehri Visthapit Colony
+          Shyampur which is
+          about 2 kilometers from Rishikesh, Haridwar Road. The school is situated in a very beautiful place in the lap
+          of the nature which provides the students pollution free environment.
+          <br><br>
+          The school was established in the year 2007 with the aim of providing quality education to the students of
+          rural area. The school is committed to the all-round development of its students. To fulfill its objective all
+          staff members of the school make continuous effort for the moral, educational and social development of the
+          students. As an educational institution we believe that every student has its own personality which we are
+          committed to nurture.
+        </p>
+      </div>
+
+      <!-- Images Grid -->
+      <div>
+        <section class="grid grid-cols-2 gap-4">
+
+          <div class="flex justify-center border-2 border-[#064289] h-[150px] items-center">
+            <img src="assests/homeAbout4.png" alt="" class="max-h-full max-w-full object-contain" />
+          </div>
+          <div class="flex justify-center border-2 border-[#E31414] h-[150px] items-center">
+            <img src="assests/homeAbout2.png" alt="" class="max-h-full max-w-full object-contain" />
+          </div>
+          <div class="flex justify-center border-2 border-[#E31414] h-[150px] items-center">
+            <img src="assests/homeAbout1.png" alt="" class="max-h-full max-w-full object-contain" />
+          </div>
+          <div class="flex justify-center border-2 border-[#064289] h-[150px] items-center">
+            <img src="assests/homeAbout3.png" alt="" class="max-h-full max-w-full object-contain" />
+          </div>
+
+        </section>
+      </div>
+
+    </section>
+  </section>
+
+
+  <!-- place to know ends -->
+
+  <!-- About us -->
+  <section class="relative bg-[url('/assests/ground.jpeg')] bg-cover bg-center min-h-[400px] w-full mt-20">
+
+    <div class="absolute inset-0 bg-red-600/80"></div>
+
+    <div class="relative z-10 text-white text-center px-4 py-12">
+      <h2 class="text-3xl font-extrabold mb-2">Facilities For Advanced Learning</h2>
+      <hr class="mx-auto w-32 border-t-4 border-orange-400 mb-4" />
+      <p class="max-w-2xl mx-auto">
+        School is equipped with all the state of the art facilities for all round development of the students
+      </p>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-6">
+
+
+        <div class="bg-[#064289] rounded-md w-40 h-40 flex flex-col items-center justify-center text-white shadow-lg">
+          <div class="bg-white rounded-full p-4 mb-2">
+            <i class="fa-solid fa-clipboard text-red-500 text-3xl"></i>
+          </div>
+          <p class="font-semibold">Laboratories</p>
+        </div>
+
+        <div class="bg-[#064289] rounded-md w-40 h-40 flex flex-col items-center justify-center text-white shadow-lg">
+          <div class="bg-white rounded-full p-4 mb-2">
+            <i class="fa-solid fa-book text-red-500 text-3xl"></i>
+          </div>
+          <p class="font-semibold">Library</p>
+        </div>
+
+        <div class="bg-[#064289] rounded-md w-40 h-40 flex flex-col items-center justify-center text-white shadow-lg">
+          <div class="bg-white rounded-full p-4 mb-2">
+            <i class="fa-solid fa-football text-red-500 text-3xl"></i>
+          </div>
+          <p class="font-semibold">Playground</p>
+        </div>
+
+        <div class="bg-[#064289] rounded-md w-40 h-40 flex flex-col items-center justify-center text-white shadow-lg">
+          <div class="bg-white rounded-full p-4 mb-2">
+            <i class="fa-solid fa-chalkboard-user text-red-500 text-3xl"></i>
+          </div>
+          <p class="font-semibold">Classrooms</p>
+        </div>
+
+        <div class="bg-[#064289] rounded-md w-40 h-40 flex flex-col items-center justify-center text-white shadow-lg">
+          <div class="bg-white rounded-full p-4 mb-2">
+            <i class="fa-solid fa-computer text-red-500 text-3xl"></i>
+          </div>
+          <p class="font-semibold">Computers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- About us ends -->
+
+
+
+  <!-- Message from Manager (Hindi) -->
+  <section class="mt-20 px-6 max-w-7xl mx-auto">
+    <h1 class="text-center text-4xl font-bold text-[#FF7010] mb-12">
+      Message from the Manager
+    </h1>
+
+    <section class="lg:flex lg:items-start gap-20">
+      <!-- Text -->
+      <div class="lg:w-3/5 text-gray-700 text-lg leading-relaxed">
+        <blockquote class="italic mb-6 text-xl text-gray-900 border-l-4 border-[#FF7010] pl-4">
+          “Education is the best friend. An educated person is respected everywhere; education builds the beauty and the
+          youth” - Chanakya.
+        </blockquote>
+
+        <p class="mb-6">
+          शिवालिक भागीरथी पब्लिक सीनियर सेकेंडरी स्कूल का उद्देश्य मात्र पुस्तकीय ज्ञान न देकर आज के विद्यार्थियों को
+          भविष्य का ऐसा नागरिक बनाना है जो अपने कर्तव्य एवं अधिकारों में सामंजस्य स्थापित कर समाज में अपना योगदान
+          सुनिश्चित कर सके।
+        </p>
+
+        <p class="mb-6">
+          हमारे विद्यालय के योग्य शिक्षक विद्यार्थियों के सर्वांगीण विकास के लिए निरंतर कार्यरत हैं। कक्षाओं में विभिन्न
+          विषयों के शिक्षण एवं शिक्षणेत्तर गतिविधियों के माध्यम से हम विद्यार्थियों के विभिन्न कौशलों के विकास के लिए
+          संकल्पित हैं।
+        </p>
+
+        <p class="mb-6">
+          शिवालिक भागीरथी पब्लिक सीनियर सेकेंडरी स्कूल में हम छात्रों को जीवन में आने वाली चुनौतियों का सामना करने के
+          लिए प्रोत्साहित करते हैं। हम अपने शिक्षकों, विद्यार्थियों, कर्मचारियों एवं अभिभावकों में अटूट विश्वास करते हैं
+          जिनकी दृढ़ इच्छाशक्ति एवं सहयोग हमारे लक्ष्य को प्राप्त करने का सतत प्रयत्न करने की हमारी प्रतिबद्धता का आधार
+          बनता है।
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div class="lg:w-2/5 mt-10 lg:mt-0 flex justify-center">
+        <img src="assests/managerSBSSS.jpg" alt="Manager" class="rounded-lg shadow-lg max-w-full h-auto" />
+      </div>
+    </section>
+  </section>
+
+  <!-- Message from Principal (English) -->
+  <section class="mt-20 px-6 max-w-7xl mx-auto">
+    <h1 class="text-center text-4xl font-bold text-[#FF7010] mb-12">
+      Message from the Principal
+    </h1>
+
+    <section class="lg:flex lg:items-start gap-20">
+      <!-- Text -->
+      <div class="lg:w-3/5 text-gray-700 text-lg leading-relaxed">
+        <blockquote class="italic mb-6 text-xl text-gray-900 border-l-4 border-[#FF7010] pl-4">
+          “Education is the best friend. An educated person is respected everywhere; education builds the beauty and the
+          youth” - Chanakya.
+        </blockquote>
+
+        <p class="mb-6">
+          Dear students, teachers, parents and visitors, I extend to you all a very warm welcome to the website of
+          Shivalik Bhagirathi Public Senior Secondary School. In the above quote, Swami Vivekananda states that
+          education is the pursuit of fresh knowledge and a willingness to acquire new things at all times. Therefore
+          education is something we all possess.
+        </p>
+
+        <p class="mb-0 font-semibold">
+          We look forward to working together to fulfill the school motto from KATHOPNISHAD:
+          <br />
+          <span class="text-[#FF7010] italic">“उत्तिष्ठत जागृत प्राप्य वरान्नीबोधत”</span>
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div class="lg:w-2/5 mt-10 lg:mt-0 flex justify-center">
+        <img src="assests/principal.jpg" alt="Principal" class="rounded-lg shadow-lg max-w-full h-auto" />
+      </div>
+    </section>
+  </section>
+
+  <!-- Message from Educational Director -->
+  <section class="mt-20 px-6 max-w-7xl mx-auto">
+    <h1 class="text-center text-4xl font-bold text-[#FF7010] mb-12">
+      Message from the Educational Director
+    </h1>
+
+    <section class="lg:flex lg:items-start gap-20">
+      <!-- Text -->
+      <div class="lg:w-3/5 text-gray-700 text-lg leading-relaxed">
+        <blockquote class="italic mb-6 text-xl text-gray-900 border-l-4 border-[#FF7010] pl-4">
+          “Education is the best friend. An educated person is respected everywhere; education builds the beauty and the
+          youth” – Chanakya.
+        </blockquote>
+
+        <p class="mb-6">
+          This quote explains the importance of education in life. At Shivalik we aim to work for holistic development
+          of our students. Apart from giving subject knowledge to the students in the class our teachers develop the
+          ability to differentiate between right and wrong. We at school try to inculcate sense of responsibility,
+          respect and trust in our children.
+        </p>
+
+        <p class="mb-6">
+          At Shivalik we believe that every learner is a diamond that needs to be carved and polished. For accomplishing
+          this we provide an environment for them, where they develop reading, writing and learning skills. We are
+          determined to achieve our aim by providing an exemplary infrastructure to work upon a child’s physical, mental
+          and artistic facets.
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div class="lg:w-2/5 mt-10 lg:mt-0 flex justify-center">
+        <img src="assests/2Lak.jpg" alt="Educational Director" class="rounded-lg shadow-lg max-w-full h-auto" />
+      </div>
+    </section>
+  </section>
+
+
+  <!-- Children’s FUTURE -->
+  <section class="relative bg-[url('/assests/dance.jpg')] bg-cover bg-center min-h-[400px] w-full mt-20">
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-red-600/80"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-4xl mx-auto px-6 py-20 text-center text-white">
+      <h1 class="text-3xl md:text-5xl font-bold mb-4">
+        Creating Your Children’s <span class="text-yellow-300">FUTURE</span>
+      </h1>
+      <p class="text-md md:text-lg mb-8">
+        Encourage children to believe in their own power to make a difference in the world. By trusting in their
+        abilities and taking action, they can have a positive impact on those around them.
+      </p>
+      <button
+        class="bg-white text-red-600 hover:bg-red-100 font-semibold px-6 py-3 rounded-md shadow inline-flex items-center gap-2 transition">
+        <i class="fa-solid fa-phone"></i>
+        Contact Us
+      </button>
+    </div>
+  </section>
+  <br>
+  <hr>
+  <!-- Footer starts -->
+
+  <footer class="bg-red-600 text-white py-10 px-6 md:px-20 mt-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- About Section -->
+      <div class="mr-24">
+        <h2 class="text-xl font-bold mb-4 border-l-4 border-orange-400 pl-2">
+          Shivalik Bhagirathi Public Senior Secondary School
+        </h2>
+        <p class="text-sm leading-relaxed font-medium">
+          At Shivalik we aim to work for holistic development of our students. Apart from giving subject knowledge to
+          the students in the class our teachers develop the ability to differentiate between right and wrong. We want
+          every student to become ready and able to take lead in changes for progress in the society and nation.
+          <br><br>
+          Here, teachers are innovative, creative and good as a listener and speaker too. They promote experimental
+          learning as they use new tools of teaching methodology which suit the needs of all students.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h2 class="text-xl font-bold mb-4 border-l-4 border-orange-400 pl-2">Quick Links</h2>
+        <ul class="space-y-2 text-sm pl-2">
+          <li><a href="index.html" class="hover:underline">&#10147; <strong>Home</strong></a></li>
+          <li><a href="about.html" class="hover:underline">&#10147; <strong>About Us</strong></a></li>
+          <li><a href="faculty.html" class="hover:underline">&#10147; <strong>Faculty</strong></a></li>
+          <li><a href="admission.html" class="hover:underline">&#10147; <strong>Admission</strong></a></li>
+          <li><a href="contact.html" class="hover:underline">&#10147; <strong>Contact Us</a></li>
+
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h2 class="text-xl font-bold mb-4 border-l-4 border-orange-400 pl-2">Contact Info</h2>
+        <ul class="text-sm space-y-4">
+          <li class="flex items-start">
+            <span class="mr-2">📧</span>
+            <strong>sbpschool07@gmail.com</strong>
+          </li>
+          <li class="flex items-start">
+            <span class="mr-2">📍</span>
+            <span class="font-semibold">
+              Shivalik Bhagirathi Public Senior Secondary School, B-90, Tehri Visthapit Colony, Lakkad Ghat Road, P.O.
+              Satyanarayan, Shyampur, Rishikesh, Dehradun, Uttarakhand - 249204
+            </span>
+          </li>
+          <li class="flex items-start">
+            <span class="mr-2">📞</span>
+            <span class="font-semibold">
+              9557440691 | 9412005947 | 7500526569 | 9760479373
+            </span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- footer ends  -->
+
+
+
+
+
+
+
+  <!-- Javascript -->
+  <script>
+    // navbavr
+    const menuButton = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    menuButton.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+    // Slider
+    const slider = document.getElementById("slider");
+    const totalSlides = slider.children.length;
+    let index = 0;
+
+    function showSlide(i) {
+      slider.style.transform = `translateX(-${i * 100}vw)`;
+    }
+
+    function nextSlide() {
+      index = (index + 1) % totalSlides;
+      showSlide(index);
+    }
+
+    setInterval(nextSlide, 3000);
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivalik Bhagrathi Public School</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+
+  <!-- Navbar Starts -->
+  <nav class="bg-slate-300 shadow-lg h-[100px] fixed top-0 left-0 right-0 z-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-24 justify-between items-center">
+
+        <!-- Logo -->
+        <div class="flex-shrink-0 flex items-center">
+          <img src="assests/bhagirathilogo.png" alt="Company Logo" class="h-20 w-auto rounded" />
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden sm:flex sm:space-x-6">
+          <a href="index.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Home</a>
+          <a href="about.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">About</a>
+          <a href="admission.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Admission</a>
+          <a href="faculty.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Faculty</a>
+          <a href="contact.html" class="text-gray-800 hover:text-blue-600 px-3 py-2 text-md font-medium">Contact Us</a>
+        </div>
+
+        <!-- Right Side Icons + Mobile Menu Button -->
+        <div class="flex items-center space-x-4">
+          <!-- Notification -->
+          <button class="text-gray-800 hover:text-blue-600 p-1 rounded-full" aria-label="View notifications">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+            </svg>
+          </button>
+
+          <!-- Profile -->
+          <img class="h-8 w-8 rounded-full border-2 border-white"
+            src="https://images.pexels.com/photos/5011647/pexels-photo-5011647.jpeg" alt="User Profile" />
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-button"
+            class="sm:hidden text-gray-800 hover:text-blue-600 focus:outline-none p-2 rounded-md cursor-pointer"
+            aria-label="Toggle menu">
+            <svg id="menu-icon" class="h-6 w-6 block" fill="none" stroke="currentColor" stroke-width="1.5"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="close-icon" class="h-6 w-6 hidden" fill="none" stroke="currentColor" stroke-width="1.5"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="sm:hidden hidden bg-slate-300 px-2 pt-2 pb-3 space-y-1">
+      <a href="index.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Home</a>
+      <a href="about.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">About</a>
+      <a href="admission.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Admission</a>
+      <a href="faculty.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Faculty</a>
+      <a href="contact.html"
+        class="block text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Navbar Ends -->
+
+
+
+  <section class="relative bg-[url('/assests/classroom1.jpg')] bg-cover bg-center min-h-[400px] w-full">
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 flex items-center justify-center h-full">
+      <h1 class="text-white text-4xl font-bold mt-[150px]">School Faculty</h1>
+    </div>
+  </section>
+
+  <!-- Faculty Start -->
+  <section class="mt-5 px-4 sm:px-8 md:px-16 lg:px-20">
+    <h1 class="text-center text-3xl font-bold text-[#FF7010]">Faculties</h1>
+    <hr class="mt-2 mx-auto w-[80%] border-[#FF7010] border-t-2" />
+
+    <!-- Director & Principal -->
+    <div class="flex flex-col lg:flex-row justify-around items-center mt-10 gap-10">
+      <!-- Academic Director -->
+      <div class="text-center">
+        <h2 class="text-2xl font-semibold">Academic Director</h2>
+        <img src="assests/2x2.jpg" alt="" class="w-[200px] mt-5 mb-2 mx-auto" />
+        <h3 class="font-semibold">Mr. Akshat Chauhan</h3>
+        <p>(Academic Director)</p>
+        <p>M.SC (Zoology), B.ED</p>
+      </div>
+
+      <!-- Principal -->
+      <div class="text-center">
+        <h2 class="text-2xl font-semibold">Administration</h2>
+        <img src="assests/1x1.jpg" alt="" class="w-[200px] mt-5 mb-2 mx-auto" />
+        <h3 class="font-semibold">Mr. Deepak Bhardwaj</h3>
+        <p>(Principal)</p>
+        <p>M.SC (Chemistry), B.ED</p>
+      </div>
+    </div>
+
+    <!-- Hindi Department -->
+    <h2 class="text-2xl mt-10 text-center font-semibold">Hindi Department</h2>
+    <div class="flex flex-wrap justify-center gap-10 mt-8">
+      <div class="text-center">
+        <img src="assests/3.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Yogita Tiwari</h3>
+        <p>M.A (Sanskrit), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/4.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Kanta Bisht</h3>
+        <p>M.A (Hindi), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/6x6.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Reena Chauhan</h3>
+        <p>M.A (Sociology), B.ED</p>
+      </div>
+    </div>
+
+    <!-- English Department -->
+    <h2 class="text-2xl mt-10 text-center font-semibold">English Department</h2>
+    <div class="flex flex-wrap justify-center gap-10 mt-8">
+      <div class="text-center">
+        <img src="assests/7x7.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Neeta Kaushik</h3>
+        <p>M.A (English), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/8x8.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mr. Prabhat Kiran Jadli</h3>
+        <p>M.A (English), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/9.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Miss. Ritu Nautiyal</h3>
+        <p>B.A, B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/10x10.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Seeta Rani</h3>
+        <p>B.A, B.ED</p>
+      </div>
+    </div>
+
+    <!-- Maths Department -->
+    <h2 class="text-2xl mt-10 text-center font-semibold">Maths Department</h2>
+    <div class="flex flex-wrap justify-center gap-10 mt-8">
+      <div class="text-center">
+        <img src="assests/11x11.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Sonu Devi</h3>
+        <p>M.SC (Maths), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/13x13.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Pooja Rawat</h3>
+        <p>M.SC (Maths), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/14x14.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Renu Lingwal</h3>
+        <p>M.A (Maths, Eco), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/56x56.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Rekha</h3>
+        <p>M.SC (Maths), B.ED</p>
+      </div>
+    </div>
+
+    <!-- Science Department -->
+    <h2 class="text-2xl mt-10 text-center font-semibold">Science Department</h2>
+    <div class="flex flex-wrap justify-center gap-10 mt-8">
+      <div class="text-center">
+        <img src="assests/15x15.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mr. Pravesh Semwal</h3>
+        <p>M.SC (Physics), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/16x16.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mr. Shailesh Negi</h3>
+        <p>B.SC (Maths), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/177.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Anjali Petwal</h3>
+        <p>M.SC (Botany), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/18x18.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Savita Bisht</h3>
+        <p>B.SC, B.ED</p>
+      </div>
+    </div>
+
+    <!-- Commerce Department -->
+    <h2 class="text-2xl mt-10 text-center font-semibold">Commerce Department</h2>
+    <div class="flex flex-wrap justify-center gap-10 mt-8">
+      <div class="text-center">
+        <img src="assests/24x24.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mr. Amit Singh</h3>
+        <p>M.COM, M.A (History), B.ED</p>
+      </div>
+
+      <div class="text-center">
+        <img src="assests/25x25.jpg" alt="" class="w-[200px] mx-auto" />
+        <h3 class="font-semibold mt-2">Mrs. Komal Tariyal</h3>
+        <p>M.A (Economics), B.ED</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- Footer starts -->
+
+  <footer class="bg-red-600 text-white py-10 px-6 md:px-20 mt-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- About Section -->
+      <div class="mr-24">
+        <h2 class="text-xl font-bold mb-4 border-l-4 border-orange-400 pl-2">
+          Shivalik Bhagirathi Public Senior Secondary School
+        </h2>
+        <p class="text-sm leading-relaxed font-medium">
+          At Shivalik we aim to work for holistic development of our students. Apart from giving subject knowledge to
+          the students in the class our teachers develop the ability to differentiate between right and wrong. We want
+          every student to become ready and able to take lead in changes for progress in the society and nation.
+          <br><br>
+          Here, teachers are innovative, creative and good as a listener and speaker too. They promote experimental
+          learning as they use new tools of teaching methodology which suit the needs of all students.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h2 class="text-xl font-bold mb-4 border-l-4 border-orange-400 pl-2">Quick Links</h2>
+        <ul class="space-y-2 text-sm pl-2">
+          <li><a href="index.html" class="hover:underline">&#10147; <strong>Home</strong></a></li>
+          <li><a href="about.html" class="hover:underline">&#10147; <strong>About Us</strong></a></li>
+          <li><a href="faculty.html" class="hover:underline">&#10147; <strong>Faculty</strong></a></li>
+          <li><a href="admission.html" class="hover:underline">&#10147; <strong>Admission</strong></a></li>
+          <li><a href="contact.html" class="hover:underline">&#10147; <strong>Contact Us</a></li>
+
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h2 class="text-xl font-bold mb-4 border-l-4 border-orange-400 pl-2">Contact Info</h2>
+        <ul class="text-sm space-y-4">
+          <li class="flex items-start">
+            <span class="mr-2">📧</span>
+            <strong>sbpschool07@gmail.com</strong>
+          </li>
+          <li class="flex items-start">
+            <span class="mr-2">📍</span>
+            <span class="font-semibold">
+              Shivalik Bhagirathi Public Senior Secondary School, B-90, Tehri Visthapit Colony, Lakkad Ghat Road, P.O.
+              Satyanarayan, Shyampur, Rishikesh, Dehradun, Uttarakhand - 249204
+            </span>
+          </li>
+          <li class="flex items-start">
+            <span class="mr-2">📞</span>
+            <span class="font-semibold">
+              9557440691 | 9412005947 | 7500526569 | 9760479373
+            </span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- footer ends  -->
+
+
+
+  <script>
+    const menuButton = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    menuButton.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+
+</html>
